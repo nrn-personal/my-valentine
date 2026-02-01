@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Uthu ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-hearts" id="background-hearts"></div>
+    <div class="sparkles" id="sparkles"></div>
+
+    <div class="card">
+        <div id="content-area">
+            <div class="header-image">
+                <!-- You can replace this URL with any of these cute options:
+                     1. Cute bear waving: https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif
+                     2. Teddy bear with heart: https://media.giphy.com/media/3o6Zt6ML6BklcajjsA/giphy.gif
+                     3. Cute cat with hearts: https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif
+                     4. Pusheen cat love: https://media.giphy.com/media/HkQhelFcAJ6Ra/giphy.gif
+                     5. Penguin with heart: https://media.giphy.com/media/mY8GEyHxdOpLq/giphy.gif
+                -->
+                <img src="https://media.tenor.com/K0Op-0SpsvkAAAAj/dudu-cute.gif" 
+                     alt="Cute Bear" 
+                     class="main-gif">
+            </div>
+            
+            <h1 class="main-text">uthudu, will you be my Valentine?</h1>
+            <p class="sub-text">I promise to debug your code and your bad days 🐛💖</p>
+
+            <div class="btn-container">
+                <button id="yes-btn">YES! 😍</button>
+                <button id="no-btn">No 😢</button>
+            </div>
+            
+            <p class="dodge-counter" id="dodge-counter"></p>
+        </div>
+
+        <div id="success-content" class="hidden">
+            <h1 class="success-title">Best Decision Ever!</h1>
+            <!-- Success GIF options:
+                 1. Bear kisses: https://media.giphy.com/media/xULW8PLGQFHWgcXL6U/giphy.gif
+                 2. Hearts explosion: https://media.giphy.com/media/R6gvnAxj2ISzJdbA63/giphy.gif
+                 3. Celebration: https://media.giphy.com/media/g9582DNuQppxC/giphy.gif
+            -->
+            <img src="https://media.tenor.com/gUiu1zyxfzYAAAAi/bear-kiss-bear-kisses.gif" 
+                 alt="Kisses" 
+                 class="success-gif"
+                 onerror="this.src='https://media.giphy.com/media/R6gvnAxj2ISzJdbA63/giphy.gif'">
+            <p class="date-text">See you on the 14th! 🥂</p>
+            <div class="hearts-burst"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
